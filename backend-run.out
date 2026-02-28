@@ -1,0 +1,73 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.phonepe:phonepay-wallet >---------------------
+[INFO] Building PhonePe Wallet Backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ phonepay-wallet >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ phonepay-wallet ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ phonepay-wallet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ phonepay-wallet ---
+[INFO] skip non existing resourceDirectory C:\Users\palad\IdeaProjects\Phonepe\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ phonepay-wallet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ phonepay-wallet <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ phonepay-wallet ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-02-27T19:52:26.681+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] c.p.p.PhonePeWalletApplication           : Starting PhonePeWalletApplication using Java 21.0.9 with PID 24804 (C:\Users\palad\IdeaProjects\Phonepe\target\classes started by palad in C:\Users\palad\IdeaProjects\Phonepe)
+2026-02-27T19:52:26.683+05:30 DEBUG 24804 --- [PhonePe Wallet Backend] [           main] c.p.p.PhonePeWalletApplication           : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-02-27T19:52:26.685+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] c.p.p.PhonePeWalletApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T19:52:27.434+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T19:52:27.500+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 3 JPA repository interfaces.
+2026-02-27T19:52:28.032+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-02-27T19:52:28.044+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T19:52:28.045+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-02-27T19:52:28.117+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T19:52:28.121+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1396 ms
+2026-02-27T19:52:28.267+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T19:52:28.325+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-02-27T19:52:28.358+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T19:52:28.576+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T19:52:28.607+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T19:52:28.776+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2321e482
+2026-02-27T19:52:28.780+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T19:52:28.829+05:30  WARN 24804 --- [PhonePe Wallet Backend] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-27T19:52:29.660+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T19:52:29.744+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T19:52:30.339+05:30  WARN 24804 --- [PhonePe Wallet Backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T19:52:30.367+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-02-27T19:52:30.818+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+2026-02-27T19:52:30.830+05:30  INFO 24804 --- [PhonePe Wallet Backend] [           main] c.p.p.PhonePeWalletApplication           : Started PhonePeWalletApplication in 4.526 seconds (process running for 4.88)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:23 min
+[INFO] Finished at: 2026-02-27T19:53:47+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.0:run (default-cli) on project phonepay-wallet: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

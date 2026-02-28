@@ -1,0 +1,160 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PhonePe-ish Wallet</title>
+  <link rel="stylesheet" href="/app.css" />
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">PhonePe-ish Wallet</div>
+    <div class="tagline">Normal, a little messy, and definitely not fancy</div>
+  </header>
+
+  <main class="grid">
+    <section class="panel" id="panel-register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <label>
+          Full name
+          <input name="name" autocomplete="name" placeholder="e.g. Riya Sharma" required />
+        </label>
+        <label>
+          Phone (10 digits)
+          <input name="phoneNumber" autocomplete="tel" placeholder="9876543210" required />
+        </label>
+        <label>
+          UPI ID
+          <input name="upiId" placeholder="riya@upi" required />
+        </label>
+        <label>
+          PIN (4-6 digits)
+          <input name="pin" type="password" inputmode="numeric" placeholder="1234" required />
+        </label>
+        <button type="submit">Create Account</button>
+      </form>
+      <pre id="registerOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label>
+          Phone
+          <input name="phoneNumber" autocomplete="tel" placeholder="9876543210" required />
+        </label>
+        <label>
+          PIN
+          <input name="pin" type="password" inputmode="numeric" placeholder="1234" required />
+        </label>
+        <button type="submit">Login</button>
+      </form>
+      <div class="token-box">
+        <div>Token:</div>
+        <input id="tokenInput" readonly value="" />
+        <div class="token-actions">
+          <button id="copyToken" type="button">Copy</button>
+          <button id="clearToken" type="button">Forget</button>
+        </div>
+      </div>
+      <pre id="loginOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-profile">
+      <h2>User Profile</h2>
+      <div class="row">
+        <button id="meBtn" type="button">Who Am I</button>
+        <button id="balanceBtn" type="button">My Balance</button>
+      </div>
+      <form id="profileForm">
+        <label>
+          UPI ID (lookup)
+          <input name="upiId" placeholder="riya@upi" />
+        </label>
+        <button type="submit">Fetch Profile</button>
+      </form>
+      <pre id="profileOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-add-money">
+      <h2>Add Money</h2>
+      <form id="addMoneyForm">
+        <label>
+          Amount
+          <input name="amount" type="number" min="1" step="0.01" placeholder="100" required />
+        </label>
+        <label>
+          Payment method (ignored)
+          <input name="paymentMethod" placeholder="cash / card / vibes" />
+        </label>
+        <button type="submit">Add Money</button>
+      </form>
+      <pre id="addMoneyOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-send-money">
+      <h2>Send Money</h2>
+      <form id="sendMoneyForm">
+        <label>
+          Sender UPI (optional)
+          <input name="senderUpi" placeholder="leave blank to use token" />
+        </label>
+        <label>
+          Receiver UPI
+          <input name="receiverUpi" placeholder="alex@upi" required />
+        </label>
+        <label>
+          Amount
+          <input name="amount" type="number" min="1" step="0.01" placeholder="50" required />
+        </label>
+        <button type="submit">Send It</button>
+      </form>
+      <pre id="sendMoneyOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-qr">
+      <h2>Receive via QR</h2>
+      <form id="qrForm">
+        <label>
+          Amount (optional)
+          <input name="amount" type="number" min="1" step="0.01" placeholder="100" />
+        </label>
+        <button type="submit">Generate QR</button>
+      </form>
+      <div class="qr-box">
+        <img id="qrImage" alt="Generated QR code" />
+        <div class="qr-meta">
+          <div>QR ID: <span id="qrId">-</span></div>
+          <div>Key: <span id="qrKey">-</span></div>
+          <div>Issued: <span id="qrIssuedAt">-</span></div>
+          <div>Payload: <span id="qrPayload">-</span></div>
+        </div>
+      </div>
+      <pre id="qrOut" class="output"></pre>
+    </section>
+
+    <section class="panel" id="panel-history">
+      <h2>Transaction History</h2>
+      <form id="historyForm">
+        <label>
+          Limit
+          <input name="limit" type="number" min="1" step="1" placeholder="10" />
+        </label>
+        <label>
+          Offset
+          <input name="offset" type="number" min="0" step="1" placeholder="0" />
+        </label>
+        <button type="submit">Load History</button>
+      </form>
+      <pre id="historyOut" class="output"></pre>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>Built with snacks and questionable design decisions.</div>
+  </footer>
+</body>
+</html>
